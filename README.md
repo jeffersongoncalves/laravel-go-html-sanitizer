@@ -2,6 +2,10 @@
 
 # Laravel Go HTML Sanitizer
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-html-sanitizer?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-html-sanitizer/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-html-sanitizer?style=flat-square)](LICENSE.md)
+
 HTML sanitizer for [Laravel for Go](https://go.laravel.com), built on [bluemonday](https://github.com/microcosm-cc/bluemonday):
 
 - safe elements only (no `<script>`, no event handlers);
